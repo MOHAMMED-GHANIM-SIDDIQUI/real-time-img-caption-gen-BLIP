@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/caption-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/caption-light.svg" width="100%" alt="AI Caption Studio: describes photos, videos and live camera frames"></picture>
+
 # AI Caption Studio
 
 > Turn images, videos, and live camera frames into intelligent captions with optional voice narration.
