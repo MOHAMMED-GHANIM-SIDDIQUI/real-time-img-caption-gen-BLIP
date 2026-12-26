@@ -543,9 +543,9 @@ def render_header():
     st.markdown(
         """
         <section class="hero">
-            <div class="hero-badge">✨ Multimodal AI Workspace</div>
+            <div class="hero-badge">Images, videos and live camera</div>
             <h1>🎥 AI Caption Studio</h1>
-            <p>Turn visuals into intelligent descriptions instantly with image, video, live-camera, and voice narration support.</p>
+            <p>Upload an image or video, or use the camera, to get a caption that can be read aloud.</p>
             <div class="hero-grid">
                 <div class="metric-pill">🖼️ Image Captioning</div>
                 <div class="metric-pill">🎬 Video Summaries</div>

@@ -22,7 +22,7 @@ flowchart TD
     D --> C
     C --> E["BLIP processor prepares tensors"]
     E --> F["BLIP captioning model generates text"]
-    F --> G["Caption displayed in premium result card"]
+    F --> G["Caption is displayed"]
     G --> H{"Voice narration enabled?"}
     H -->|Yes| I["gTTS creates MP3 bytes in memory"]
     H -->|No| J["Done"]
